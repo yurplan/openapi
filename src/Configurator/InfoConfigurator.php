@@ -64,14 +64,14 @@ class InfoConfigurator
         return $this;
     }
 
-    public function contact(string $name = null, string $url = null, string $email = null, array $specificationExtensions = []): static
+    public function contact(?string $name = null, ?string $url = null, ?string $email = null, array $specificationExtensions = []): static
     {
         $this->contact = new Contact($name, $url, $email, $specificationExtensions);
 
         return $this;
     }
 
-    public function license(string $name, string $identifier = null, string $url = null, array $specificationExtensions = []): static
+    public function license(string $name, ?string $identifier = null, ?string $url = null, array $specificationExtensions = []): static
     {
         $this->license = new License($name, $identifier, $url, $specificationExtensions);
 

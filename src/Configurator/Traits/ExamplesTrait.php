@@ -27,7 +27,7 @@ trait ExamplesTrait
      */
     private ?array $examples = null;
 
-    public function example(mixed $name, ExampleConfigurator|ReferenceConfigurator $example = null): static
+    public function example(mixed $name, ExampleConfigurator|ReferenceConfigurator|null $example = null): static
     {
         if ($example) {
             $this->examples[$name] = $example->build();

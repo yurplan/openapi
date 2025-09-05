@@ -22,7 +22,7 @@ trait ServerVariablesTrait
      */
     private array $variables = [];
 
-    public function variable(string $name, string $default, string $description = null, array $enum = null, array $specificationExtensions = []): static
+    public function variable(string $name, string $default, ?string $description = null, ?array $enum = null, array $specificationExtensions = []): static
     {
         $this->variables[$name] = new ServerVariable($default, $description, $enum, $specificationExtensions);
 

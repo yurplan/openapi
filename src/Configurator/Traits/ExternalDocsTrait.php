@@ -19,7 +19,7 @@ trait ExternalDocsTrait
 {
     private ?ExternalDocumentation $externalDocs = null;
 
-    public function externalDocs(string $url, string $description = null, array $specificationExtensions = []): static
+    public function externalDocs(string $url, ?string $description = null, array $specificationExtensions = []): static
     {
         $this->externalDocs = new ExternalDocumentation($url, $description, $specificationExtensions);
 

@@ -41,7 +41,7 @@ class PathItemConfigurator
         $this->openApiBuilder = $openApiBuilder;
     }
 
-    public function build(PathItem $toMergeWith = null): PathItem
+    public function build(?PathItem $toMergeWith = null): PathItem
     {
         return new PathItem(
             ref: $this->ref ?: $toMergeWith?->getRef(),

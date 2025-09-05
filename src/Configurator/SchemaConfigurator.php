@@ -87,7 +87,7 @@ class SchemaConfigurator
      */
     private ?array $anyOf = null;
 
-    public static function createFromDefinition(self|ReferenceConfigurator|string|array $definition = null): self|ReferenceConfigurator
+    public static function createFromDefinition(self|ReferenceConfigurator|string|array|null $definition = null): self|ReferenceConfigurator
     {
         // Empty schema
         if (!$definition) {
@@ -418,7 +418,7 @@ class SchemaConfigurator
         return $this;
     }
 
-    public function discriminator(string $propertyName, array $mapping = null, array $specificationExtensions = []): static
+    public function discriminator(string $propertyName, ?array $mapping = null, array $specificationExtensions = []): static
     {
         $this->discriminator = new Discriminator($propertyName, $mapping, $specificationExtensions);
 
@@ -426,11 +426,11 @@ class SchemaConfigurator
     }
 
     public function xml(
-        string $name = null,
-        string $namespace = null,
-        string $prefix = null,
-        bool $attribute = null,
-        bool $wrapped = null,
+        ?string $name = null,
+        ?string $namespace = null,
+        ?string $prefix = null,
+        ?bool $attribute = null,
+        ?bool $wrapped = null,
         array $specificationExtensions = [],
     ): static {
         $this->xml = new Xml($name, $namespace, $prefix, $attribute, $wrapped, $specificationExtensions);

@@ -36,7 +36,7 @@ use Selency\OpenApi\Configurator\TagConfigurator;
  */
 interface OpenApiBuilderInterface
 {
-    public function schema(SchemaConfigurator|ReferenceConfigurator|string $definition = null): SchemaConfigurator|ReferenceConfigurator;
+    public function schema(SchemaConfigurator|ReferenceConfigurator|string|null $definition = null): SchemaConfigurator|ReferenceConfigurator;
 
     public function callbackRequest(): CallbackRequestConfigurator;
 

@@ -29,7 +29,7 @@ class ComponentsConfigurator
     private array $callbacks = [];
     private array $pathItems = [];
 
-    public function build(Components $toMergeWith = null): Components
+    public function build(?Components $toMergeWith = null): Components
     {
         if (!$toMergeWith) {
             $toMergeWith = new Components();
